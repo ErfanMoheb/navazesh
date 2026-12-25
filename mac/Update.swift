@@ -33,8 +33,9 @@ final class Update {
         self.say(["s": "fail", "msg": "No answer from GitHub. Is this Mac online?"])
         return
       }
-      let number = release.tag_name.trimmingCharacters(in: CharacterSet(charactersIn: "v"))
-      guard number.compare(self.version, options: .numeric) == .orderedDescending else {
+      // versions are called v1.2.3; other releases hold models
+      let number = String(release.tag_name.dropFirst())
+      guard release.tag_name.hasPrefix("v"), number.compare(self.version, options: .numeric) == .orderedDescending else {
         self.say(["s": "same"])
         return
       }
@@ -99,7 +100,7 @@ final class Update {
     let shell = Process()
     shell.executableURL = URL(fileURLWithPath: "/bin/sh")
     shell.arguments = ["-c", "while /bin/kill -0 \(getpid()) 2>/dev/null; do sleep 0.2; done; /usr/bin/open \"$0\"", me.path]
-    try shell.run()
+    if !Test.on { try shell.run() }
     // through the run loop, not from inside a block of the main queue: the app saves first and needs that queue for it
     DispatchQueue.main.asyncAfter(deadline: .now() + 1) { RunLoop.main.perform(inModes: [.common]) { NSApp.terminate(nil) } }
     DispatchQueue.global().asyncAfter(deadline: .now() + 9) { exit(0) }
