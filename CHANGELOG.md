@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (25 December 2026)
+
+- Taking a long song apart needs no more memory than a short one, about 2 GB. Before, it grew with the length of the song.
+- That memory is free again before the notes are heard.
+
 ## 1.0.0 (25 December 2026)
 
 The first public version.

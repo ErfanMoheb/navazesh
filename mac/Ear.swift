@@ -14,7 +14,6 @@ final class Ear {
   private var part = 0.0
   private var told = 0.0
   private var waiting: [Done] = []
-  private var stems: Stems?
   var say: ([String: Any]) -> Void = { _ in }
   /// the model that takes the instruments apart, once it is there
   var stemsModel: () -> URL? = { nil }
@@ -33,8 +32,7 @@ final class Ear {
 
   /// A song with more than a piano: the piano and the singer each for themselves. nil = stopped
   private func takeApart(_ pcm: URL, _ model: URL, _ like: String) throws -> Apart? {
-    let net = try stems ?? Stems(Stems.ready(model))
-    stems = net
+    let net = try Stems(Stems.ready(model))
     guard let taste = try net.taste(pcm, { self.at(.apart, 0.08 * $0) }) else { return nil }
     let keys = taste["keys"] ?? 0
     let voice = taste["vocal"] ?? 0
@@ -102,11 +100,11 @@ final class Ear {
     var apart: Apart?
     if let model = stemsModel() {
       do {
-        apart = try takeApart(pcm, model, like)
+        // the pool lets go of the model: two gigabytes that nobody needs while the notes are heard
+        apart = try autoreleasepool { try takeApart(pcm, model, like) }
         if apart == nil { return false }
       } catch {
         NSLog("stems: %@", "\(error)")  // without them the song is heard as it is
-        stems = nil
       }
     }
     let models = Bundle.main.resourceURL!.appendingPathComponent("models")

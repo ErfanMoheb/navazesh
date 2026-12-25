@@ -1,5 +1,6 @@
-// A song -> its instruments. BS-RoFormer (MVSep Mega, 53 stems, MIT) run by Core ML on the graphics chip: ten seconds at a time, a new window every five.
-// In and out: stereo 16 bit at 44.1 kHz, as Songs.decode writes it.
+// A song -> its instruments. BS-RoFormer (MVSep Mega, 53 stems) run by Core ML on the graphics chip, ten seconds at a time.
+// In and out: stereo 16 bit at 44.1 kHz, as Songs.decode writes it. Every window has an autoreleasepool of its own, so that a long
+// song needs no more memory than a short one.
 import Accelerate
 import CoreML
 import Foundation
@@ -155,7 +156,7 @@ final class Stems {
     for (k, f) in [0.12, 0.37, 0.62, 0.87].enumerated() {
       if part(Double(k) / 4) { return nil }
       let x = take(d, max(0, min(len - span, Int(Double(len) * f) - span / 2)))
-      let y = try split(x, Array(Stems.names.indices))
+      let y = try autoreleasepool { try split(x, Array(Stems.names.indices)) }
       for i in y.indices { sum[i] += loud(y[i]) }
       var r = x
       for n in ["keys", "vocal", "strings", "guitar", "bass", "drums"] {
@@ -198,7 +199,7 @@ final class Stems {
     while at < len {
       if part(Double(at) / Double(len)) { return false }
       let x = take(d, at)
-      let y = try split(x, ix)
+      let y = try autoreleasepool { try split(x, ix) }
       let last = at + n >= len
       for (k, o) in out.enumerated() {
         var z = o.inverted ? x : [[Float](repeating: 0, count: n), [Float](repeating: 0, count: n)]
