@@ -1,0 +1,6 @@
+BasedOnStyle: Google
+ColumnLimit: 120
+IncludeBlocks: Preserve
+SortIncludes: Never
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortLoopsOnASingleLine: true

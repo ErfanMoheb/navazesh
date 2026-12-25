@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Tinos, 'Times New Roman', Times, serif" role="img" aria-label="How Navazesh turns a recording into sheet music">
+  <title>How Navazesh turns a recording into sheet music</title>
+  <rect width="1200" height="560" rx="18" fill="#fff"/>
+  <rect x="1" y="1" width="1198" height="558" rx="17" fill="none" stroke="#e8dcdd" stroke-width="2"/>
+  <path d="M190 280 H232" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M422 235 C450 235 440 95 470 95" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M422 280 H470" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M422 325 C450 325 440 465 470 465" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M700 95 C728 95 722 165 750 165" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M700 265 C728 265 722 195 750 195" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M700 465 C728 465 722 410 750 410" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M422 300 C446 300 440 372 470 372 H700 C728 372 726 380 750 380" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M970 180 C998 180 990 255 1018 255" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M970 395 C998 395 990 305 1018 305" fill="none" stroke="#5b1524" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="52" y="266.6" width="5" height="26.8" rx="2.5" fill="#5b1524"/>
+  <rect x="63" y="257.3" width="5" height="45.3" rx="2.5" fill="#5b1524"/>
+  <rect x="74" y="244.4" width="5" height="71.2" rx="2.5" fill="#5b1524"/>
+  <rect x="85" y="253.7" width="5" height="52.7" rx="2.5" fill="#5b1524"/>
+  <rect x="96" y="261.1" width="5" height="37.9" rx="2.5" fill="#5b1524"/>
+  <rect x="107" y="238.8" width="5" height="82.3" rx="2.5" fill="#5b1524"/>
+  <rect x="118" y="251.8" width="5" height="56.4" rx="2.5" fill="#5b1524"/>
+  <rect x="129" y="259.2" width="5" height="41.6" rx="2.5" fill="#5b1524"/>
+  <rect x="140" y="248.1" width="5" height="63.8" rx="2.5" fill="#5b1524"/>
+  <rect x="151" y="255.5" width="5" height="49.0" rx="2.5" fill="#5b1524"/>
+  <rect x="162" y="262.9" width="5" height="34.2" rx="2.5" fill="#5b1524"/>
+  <rect x="173" y="267.3" width="5" height="25.3" rx="2.5" fill="#5b1524"/>
+  <text x="50" y="362" font-size="20" font-weight="700" fill="#1d1115">A recording</text><text x="50" y="385" font-size="16" fill="#6d5a5e">MP3, M4A, WAV, FLAC</text>
+  <rect x="232" y="210" width="190" height="140" rx="10" fill="#fbf6f6" stroke="#e8dcdd" stroke-width="1.5"/>
+  <text x="248" y="239" font-size="20" font-weight="700" fill="#1d1115">Takes it apart</text>
+  <text x="248" y="263" font-size="16" fill="#6d5a5e">when there is more</text>
+  <text x="248" y="283" font-size="16" fill="#6d5a5e">than a piano in it</text>
+  <text x="248" y="335" font-size="15" font-weight="700" fill="#5b1524">MVSep Mega</text>
+  <rect x="470" y="50" width="230" height="96" rx="10" fill="#fbf6f6" stroke="#e8dcdd" stroke-width="1.5"/>
+  <text x="486" y="79" font-size="20" font-weight="700" fill="#1d1115">Hears the notes</text>
+  <text x="486" y="103" font-size="16" fill="#6d5a5e">begin, end, strength, pedal</text>
+  <text x="486" y="131" font-size="15" font-weight="700" fill="#5b1524">Transkun 2</text>
+  <rect x="470" y="232" width="230" height="96" rx="10" fill="#fbf6f6" stroke="#e8dcdd" stroke-width="1.5"/>
+  <text x="486" y="261" font-size="20" font-weight="700" fill="#1d1115">Hears beats and bars</text>
+  <text x="486" y="285" font-size="16" fill="#6d5a5e">in the whole recording</text>
+  <text x="486" y="313" font-size="15" font-weight="700" fill="#5b1524">Beat This!</text>
+  <rect x="470" y="417" width="230" height="96" rx="10" fill="#fbf6f6" stroke="#e8dcdd" stroke-width="1.5"/>
+  <text x="486" y="446" font-size="20" font-weight="700" fill="#1d1115">Hears the singer</text>
+  <text x="486" y="470" font-size="16" fill="#6d5a5e">a line above the piano</text>
+  <text x="486" y="498" font-size="15" font-weight="700" fill="#5b1524">Basic Pitch</text>
+  <rect x="750" y="112" width="220" height="136" rx="10" fill="#fbf6f6" stroke="#e8dcdd" stroke-width="1.5"/>
+  <text x="766" y="141" font-size="20" font-weight="700" fill="#1d1115">Arranges</text>
+  <text x="766" y="165" font-size="16" fill="#6d5a5e">tune, key, harmony, hands:</text>
+  <text x="766" y="185" font-size="16" fill="#6d5a5e">an easy and a medium</text>
+  <text x="766" y="205" font-size="16" fill="#6d5a5e">version</text>
+  <text x="766" y="233" font-size="15" font-weight="700" fill="#5b1524">Navazesh</text>
+  <rect x="750" y="322" width="220" height="146" rx="10" fill="#fbf6f6" stroke="#e8dcdd" stroke-width="1.5"/>
+  <text x="766" y="351" font-size="20" font-weight="700" fill="#1d1115">Writes the full score</text>
+  <text x="766" y="375" font-size="16" fill="#6d5a5e">bars, voices, note values;</text>
+  <text x="766" y="395" font-size="16" fill="#6d5a5e">Navazesh joins its windows</text>
+  <text x="766" y="415" font-size="16" fill="#6d5a5e">into one clean score</text>
+  <text x="766" y="453" font-size="15" font-weight="700" fill="#5b1524">Rubato</text>
+  <rect x="1018" y="198" width="150" height="164" rx="10" fill="#5b1524" stroke="#5b1524" stroke-width="1.5"/>
+  <text x="1034" y="227" font-size="20" font-weight="700" fill="#fff">On the desk</text>
+  <text x="1034" y="251" font-size="16" fill="#f3dfe1">a book of pages,</text>
+  <text x="1034" y="271" font-size="16" fill="#f3dfe1">falling notes,</text>
+  <text x="1034" y="291" font-size="16" fill="#f3dfe1">a concert grand,</text>
+  <text x="1034" y="311" font-size="16" fill="#f3dfe1">PDF, MusicXML,</text>
+  <text x="1034" y="331" font-size="16" fill="#f3dfe1">MIDI</text>
+  <circle cx="232" cy="280" r="4.5" fill="#5b1524"/>
+  <circle cx="470" cy="95" r="4.5" fill="#5b1524"/>
+  <circle cx="470" cy="280" r="4.5" fill="#5b1524"/>
+  <circle cx="470" cy="465" r="4.5" fill="#5b1524"/>
+  <circle cx="750" cy="165" r="4.5" fill="#5b1524"/>
+  <circle cx="750" cy="195" r="4.5" fill="#5b1524"/>
+  <circle cx="750" cy="410" r="4.5" fill="#5b1524"/>
+  <circle cx="750" cy="380" r="4.5" fill="#5b1524"/>
+  <circle cx="1018" cy="255" r="4.5" fill="#5b1524"/>
+  <circle cx="1018" cy="305" r="4.5" fill="#5b1524"/>
+</svg>
